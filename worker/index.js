@@ -102,30 +102,31 @@ import f99 from "../public/files/eh/save-energy-save-money-tips.pdf";
 import f100 from "../public/foodconnect-shed.html";
 import f101 from "../public/get-updates.html";
 import f102 from "../public/getting-a-better-energy-deal.html";
-import f103 from "../public/household-energy-downloads.html";
-import f104 from "../public/how-to-choose-a-tariff.html";
-import f105 from "../public/how-to-keep-cool.html";
-import f106 from "../public/how-to-videos.html";
-import f107 from "../public/index.html";
-import f108 from "../public/its-time-for-rental-reforms.html";
-import f109 from "../public/key-organisations-and-documents.html";
-import f110 from "../public/livable-homes-for-all.html";
-import f111 from "../public/make-renting-fair-in-queensland.html";
-import f112 from "../public/mandatory-energy-standards-for-rentals.html";
-import f113 from "../public/membership.html";
-import f114 from "../public/mould-and-your-home.html";
-import f115 from "../public/no-interest-loans.html";
-import f116 from "../public/privacy-policy.html";
-import f117 from "../public/reading-your-meter.html";
-import f118 from "../public/save-energy-save-money.html";
-import f119 from "../public/sign-acoss-declaration.html";
-import f120 from "../public/solar-for-rentals-principles.html";
-import f121 from "../public/solar-for-rentals.html";
-import f122 from "../public/take-action.html";
-import f123 from "../public/training-modules.html";
-import f124 from "../public/understanding-your-electricity-bill.html";
-import f125 from "../public/what-do-tariffs-mean.html";
-import f126 from "../public/who-are-we.html";
+import f103 from "../public/home-energy-tools.html";
+import f104 from "../public/household-energy-downloads.html";
+import f105 from "../public/how-to-choose-a-tariff.html";
+import f106 from "../public/how-to-keep-cool.html";
+import f107 from "../public/how-to-videos.html";
+import f108 from "../public/index.html";
+import f109 from "../public/its-time-for-rental-reforms.html";
+import f110 from "../public/key-organisations-and-documents.html";
+import f111 from "../public/livable-homes-for-all.html";
+import f112 from "../public/make-renting-fair-in-queensland.html";
+import f113 from "../public/mandatory-energy-standards-for-rentals.html";
+import f114 from "../public/membership.html";
+import f115 from "../public/mould-and-your-home.html";
+import f116 from "../public/no-interest-loans.html";
+import f117 from "../public/privacy-policy.html";
+import f118 from "../public/reading-your-meter.html";
+import f119 from "../public/save-energy-save-money.html";
+import f120 from "../public/sign-acoss-declaration.html";
+import f121 from "../public/solar-for-rentals-principles.html";
+import f122 from "../public/solar-for-rentals.html";
+import f123 from "../public/take-action.html";
+import f124 from "../public/training-modules.html";
+import f125 from "../public/understanding-your-electricity-bill.html";
+import f126 from "../public/what-do-tariffs-mean.html";
+import f127 from "../public/who-are-we.html";
 
 const FILES = {
   "/404.html": [f0, "text/html; charset=utf-8"],
@@ -231,30 +232,31 @@ const FILES = {
   "/foodconnect-shed.html": [f100, "text/html; charset=utf-8"],
   "/get-updates.html": [f101, "text/html; charset=utf-8"],
   "/getting-a-better-energy-deal.html": [f102, "text/html; charset=utf-8"],
-  "/household-energy-downloads.html": [f103, "text/html; charset=utf-8"],
-  "/how-to-choose-a-tariff.html": [f104, "text/html; charset=utf-8"],
-  "/how-to-keep-cool.html": [f105, "text/html; charset=utf-8"],
-  "/how-to-videos.html": [f106, "text/html; charset=utf-8"],
-  "/index.html": [f107, "text/html; charset=utf-8"],
-  "/its-time-for-rental-reforms.html": [f108, "text/html; charset=utf-8"],
-  "/key-organisations-and-documents.html": [f109, "text/html; charset=utf-8"],
-  "/livable-homes-for-all.html": [f110, "text/html; charset=utf-8"],
-  "/make-renting-fair-in-queensland.html": [f111, "text/html; charset=utf-8"],
-  "/mandatory-energy-standards-for-rentals.html": [f112, "text/html; charset=utf-8"],
-  "/membership.html": [f113, "text/html; charset=utf-8"],
-  "/mould-and-your-home.html": [f114, "text/html; charset=utf-8"],
-  "/no-interest-loans.html": [f115, "text/html; charset=utf-8"],
-  "/privacy-policy.html": [f116, "text/html; charset=utf-8"],
-  "/reading-your-meter.html": [f117, "text/html; charset=utf-8"],
-  "/save-energy-save-money.html": [f118, "text/html; charset=utf-8"],
-  "/sign-acoss-declaration.html": [f119, "text/html; charset=utf-8"],
-  "/solar-for-rentals-principles.html": [f120, "text/html; charset=utf-8"],
-  "/solar-for-rentals.html": [f121, "text/html; charset=utf-8"],
-  "/take-action.html": [f122, "text/html; charset=utf-8"],
-  "/training-modules.html": [f123, "text/html; charset=utf-8"],
-  "/understanding-your-electricity-bill.html": [f124, "text/html; charset=utf-8"],
-  "/what-do-tariffs-mean.html": [f125, "text/html; charset=utf-8"],
-  "/who-are-we.html": [f126, "text/html; charset=utf-8"],
+  "/home-energy-tools.html": [f103, "text/html; charset=utf-8"],
+  "/household-energy-downloads.html": [f104, "text/html; charset=utf-8"],
+  "/how-to-choose-a-tariff.html": [f105, "text/html; charset=utf-8"],
+  "/how-to-keep-cool.html": [f106, "text/html; charset=utf-8"],
+  "/how-to-videos.html": [f107, "text/html; charset=utf-8"],
+  "/index.html": [f108, "text/html; charset=utf-8"],
+  "/its-time-for-rental-reforms.html": [f109, "text/html; charset=utf-8"],
+  "/key-organisations-and-documents.html": [f110, "text/html; charset=utf-8"],
+  "/livable-homes-for-all.html": [f111, "text/html; charset=utf-8"],
+  "/make-renting-fair-in-queensland.html": [f112, "text/html; charset=utf-8"],
+  "/mandatory-energy-standards-for-rentals.html": [f113, "text/html; charset=utf-8"],
+  "/membership.html": [f114, "text/html; charset=utf-8"],
+  "/mould-and-your-home.html": [f115, "text/html; charset=utf-8"],
+  "/no-interest-loans.html": [f116, "text/html; charset=utf-8"],
+  "/privacy-policy.html": [f117, "text/html; charset=utf-8"],
+  "/reading-your-meter.html": [f118, "text/html; charset=utf-8"],
+  "/save-energy-save-money.html": [f119, "text/html; charset=utf-8"],
+  "/sign-acoss-declaration.html": [f120, "text/html; charset=utf-8"],
+  "/solar-for-rentals-principles.html": [f121, "text/html; charset=utf-8"],
+  "/solar-for-rentals.html": [f122, "text/html; charset=utf-8"],
+  "/take-action.html": [f123, "text/html; charset=utf-8"],
+  "/training-modules.html": [f124, "text/html; charset=utf-8"],
+  "/understanding-your-electricity-bill.html": [f125, "text/html; charset=utf-8"],
+  "/what-do-tariffs-mean.html": [f126, "text/html; charset=utf-8"],
+  "/who-are-we.html": [f127, "text/html; charset=utf-8"],
 };
 
 function respond(entry, status = 200, path = "") {
