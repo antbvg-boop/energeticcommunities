@@ -1,15 +1,24 @@
 #!/usr/bin/env python3
 """Build the static site into public/.
 
-Usage: python3 scripts/build.py
+Usage: python3 scripts/build.py              # version A, the live site, into public/
+       python3 scripts/build.py --variant b  # version B (comparison), into dist-b/
 
 Reads content/<slug>.html fragments (see scripts/import_content.py) and
 templates/*.html, and writes public/<slug>.html. Standard library only.
+
+A variant lives in variants/<name>/: variant.py (navigation and content
+changes), templates/ and content/ (files that replace the shared ones),
+extra.css (appended to the shared stylesheet) and main.js. Everything else is
+shared with version A.
 """
 import html
+import importlib.util
 import json
 import os
 import re
+import shutil
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
@@ -153,14 +162,24 @@ def contains(item, slug):
     return s == slug or any(contains(k, slug) for k in kids)
 
 
+SUB_TOGGLES = False  # variants can add a show/hide button to each menu group
+
+
 def render_nav(current):
     out = ['<ul>']
-    for item in NAV:
+    for n, item in enumerate(NAV):
         label, slug, kids = item
         active = ' class="active"' if contains(item, current) else ""
-        if kids:
+        if kids and SUB_TOGGLES:
+            out.append(f'<li class="has-sub{" active" if active else ""}">'
+                       f'<a href="{href(slug)}">{esc(label)}</a>'
+                       f'<button class="sub-toggle" type="button" aria-expanded="false" '
+                       f'aria-controls="sub-{n}"><span class="visually-hidden">{esc(label)} pages</span></button>'
+                       f'<ul class="sub" id="sub-{n}">')
+        elif kids:
             out.append(f'<li class="has-sub{" active" if active else ""}">'
                        f'<a href="{href(slug)}" aria-haspopup="true">{esc(label)}</a><ul class="sub">')
+        if kids:
             for kl, ks, kk in kids:
                 cur = ' aria-current="page"' if ks == current else ""
                 out.append(f'<li><a href="{href(ks)}"{cur}>{esc(kl)}</a></li>')
@@ -227,10 +246,62 @@ def fill(tpl, **kw):
     return tpl
 
 
+VARIANT = None   # the loaded variants/<name>/variant.py module, if any
+VDIR = None
+
+
+def src(kind, name):
+    """Path of a template or content file, preferring the variant's copy."""
+    if VDIR:
+        p = os.path.join(VDIR, kind, name)
+        if os.path.exists(p):
+            return p
+    return os.path.join(TEMPLATES if kind == "templates" else CONTENT, name)
+
+
+def load_variant(name):
+    global VARIANT, VDIR, OUT, NAV, SUB_TOGGLES
+    VDIR = os.path.join(ROOT, "variants", name)
+    spec = importlib.util.spec_from_file_location("variant_" + name, os.path.join(VDIR, "variant.py"))
+    VARIANT = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(VARIANT)
+    OUT = os.path.join(ROOT, f"dist-{name}")
+    NAV = VARIANT.NAV
+    SUB_TOGGLES = True
+    TITLE_OVERRIDES.update(getattr(VARIANT, "TITLE_OVERRIDES", {}))
+    DESCRIPTIONS.update(getattr(VARIANT, "DESCRIPTIONS", {}))
+    # Static files (images, PDFs, fonts) are shared with version A
+    if os.path.exists(OUT):
+        shutil.rmtree(OUT)
+    shutil.copytree(os.path.join(ROOT, "public"), OUT,
+                    ignore=lambda d, fs: [f for f in fs if f.endswith(".html") and d == os.path.join(ROOT, "public")])
+    css = read(os.path.join(OUT, "assets", "css", "site.css"))
+    for old, new in getattr(VARIANT, "CSS_REPLACE", []):
+        css = css.replace(old, new)
+    css += "\n" + read(os.path.join(VDIR, "extra.css"))
+    with open(os.path.join(OUT, "assets", "css", "site.css"), "w", encoding="utf-8") as f:
+        f.write(css)
+    shutil.copy(os.path.join(VDIR, "main.js"), os.path.join(OUT, "assets", "js", "main.js"))
+
+
+def transform(slug, text):
+    if not VARIANT:
+        return text
+    text = getattr(VARIANT, "PREPEND", {}).get(slug, "") + text + getattr(VARIANT, "APPEND", {}).get(slug, "")
+    for where, pattern, repl in getattr(VARIANT, "TRANSFORMS", []):
+        if where == "*" or where == slug:
+            text, n = re.subn(pattern, repl, text)
+            if not n and where != "*":
+                sys.exit(f"variant transform matched nothing on {slug}: {pattern}")
+    return text
+
+
 def main():
-    base = read(os.path.join(TEMPLATES, "base.html"))
-    page_tpl = read(os.path.join(TEMPLATES, "page.html"))
-    home = read(os.path.join(TEMPLATES, "home.html"))
+    if "--variant" in sys.argv:
+        load_variant(sys.argv[sys.argv.index("--variant") + 1])
+    base = read(src("templates", "base.html"))
+    page_tpl = read(src("templates", "page.html"))
+    home = transform("index", read(src("templates", "home.html"))).replace("{{EPI}}", EPI_URL)
     titles = json.loads(read(os.path.join(CONTENT, "_titles.json")))
 
     def write(slug, title, body):
@@ -241,7 +312,7 @@ def main():
             out = re.sub(r'(href|src)="(?![a-z]+:|/|#)', r'\1="/', out)
         with open(os.path.join(OUT, href(slug)), "w", encoding="utf-8") as f:
             f.write(out)
-        print("wrote", href(slug))
+        print("wrote", os.path.relpath(os.path.join(OUT, href(slug)), ROOT))
 
     write("index", "Home", home)
     write("404", "Page not found", fill(
@@ -249,14 +320,17 @@ def main():
         content='<p>Sorry, we couldn’t find that page. It may have moved when the site was rebuilt.</p>'
                 '<p><a class="btn btn-green" href="/">Go to the home page <span class="arrow">→</span></a></p>',
         aside="", layout_class=" no-aside"))
-    for fn in sorted(os.listdir(CONTENT)):
+    names = set(os.listdir(CONTENT))
+    if VDIR and os.path.isdir(os.path.join(VDIR, "content")):
+        names |= set(os.listdir(os.path.join(VDIR, "content")))
+    for fn in sorted(names):
         if not fn.endswith(".html") or fn == "index.html":
             continue
         slug = fn[:-5]
         title = TITLE_OVERRIDES.get(slug, titles.get(slug, {}).get("title", slug))
         aside = render_aside(slug)
         body = fill(page_tpl, title=esc(title), crumbs=render_crumbs(slug, title),
-                    content=(read(os.path.join(CONTENT, fn)) + EXTRA.get(slug, "")).replace("{{EPI}}", EPI_URL),
+                    content=transform(slug, read(src("content", fn)) + EXTRA.get(slug, "")).replace("{{EPI}}", EPI_URL),
                     aside=aside, layout_class="" if aside else " no-aside")
         write(slug, title, body)
 
