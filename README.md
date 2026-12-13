@@ -56,6 +56,18 @@ npx wrangler@4 deploy
 `public/` is still a plain static folder, so it can also go to Cloudflare Pages,
 GitHub Pages or Netlify with `public` as the output directory.
 
+## To do
+
+- [ ] **Fix the Donate link.** The "Donate" link on the Take Action page
+  (`content/take-action.html`) points to
+  `https://www.energeticcommunities.org.au/take-action/donate/`, which no longer
+  exists (page not found). The link stays for now; point it at a working donation page
+  (for example Stripe, PayPal or GiveNow), then rebuild and redeploy.
+- [ ] Replace the bank-transfer-only membership sign-up and the email link on
+  "Sign Up to Updates" with real forms once a membership and mailing-list service is chosen.
+- [ ] Update the privacy policy: it still says the site uses Google Analytics and
+  Squarespace, which is no longer true.
+
 ## Notes
 
 - The font is Figtree (Google Fonts), a free stand-in for the commercial typeface used on energyalliance.org.
