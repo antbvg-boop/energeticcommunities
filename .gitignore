@@ -2,3 +2,5 @@ __pycache__/
 .DS_Store
 node_modules/
 .wrangler/
+dist-b/
+worker/b.js

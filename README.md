@@ -59,6 +59,26 @@ npx wrangler@4 deploy
 `public/` is still a plain static folder, so it can also go to Cloudflare Pages,
 GitHub Pages or Netlify with `public` as the output directory.
 
+## Version B (comparison site for user testing)
+
+A reworked version of the site lives alongside the live one, for testing with real people.
+It leads with advocacy (energy, housing, equity and climate change), simplifies the menu to
+four groups, fixes the menu's keyboard order, and puts task links at the top of the tools and
+EmPowering Households pages. It is served at https://energeticcommunities-b.antbvg.workers.dev
+and asks search engines not to index it.
+
+Only the differences are stored, in `variants/b/`: `variant.py` (menu and content changes),
+`templates/`, `content/`, `extra.css` and `main.js`. Everything else is shared with the live
+site, so edits to shared content show up in both. To build and deploy it:
+
+```bash
+python3 scripts/build.py --variant b && python3 scripts/gen_worker.py --variant b
+```
+
+```bash
+npx wrangler deploy --config wrangler-b.jsonc
+```
+
 ## To do
 
 - [ ] Set up online donations (for example Stripe, PayPal or GiveNow). For now the Take Action
