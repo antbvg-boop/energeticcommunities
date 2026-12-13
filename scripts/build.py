@@ -43,7 +43,7 @@ NAV = [
     ]),
     ("Consumer Research", "consumer-research", []),
     ("Take Action", "take-action", [
-        ("Take Action!", "take-action", []),
+        ("Take Action", "take-action", []),
         ("It’s time for Rental Reforms", "its-time-for-rental-reforms", []),
         ("Feedback on the 10 Year Energy & Jobs Plan", "feedback-on-the-10-year-energy-jobs-plan", []),
         ("Sign Up to Updates", "get-updates", []),
@@ -79,8 +79,6 @@ EXTRA = {
 <p>Email us and we’ll add you to our e-news updates, sent when we have big news to share.</p>
 <p><a class="btn btn-green" href="mailto:core@energeticcommunities.org.au?subject=Sign%20me%20up%20to%20updates">Email us to sign up <span class="arrow">→</span></a></p>
 </div>""",
-    "contact-us": """
-<p>Email: <a href="mailto:core@energeticcommunities.org.au">core@energeticcommunities.org.au</a></p>""",
 }
 
 
