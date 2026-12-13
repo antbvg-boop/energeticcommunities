@@ -1,0 +1,11 @@
+{
+  "name": "energeticcommunities",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "account_id": "e19a5a3622c768457bb2a74c6f84a605",
+  "workers_dev": true,
+  "rules": [
+    { "type": "Text", "globs": ["**/*.html", "**/*.css", "**/main.js"] },
+    { "type": "Data", "fallthrough": false, "globs": ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp", "**/*.ico", "**/*.pdf"] }
+  ]
+}
