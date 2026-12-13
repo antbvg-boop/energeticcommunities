@@ -13,7 +13,7 @@ OUT = os.path.join(ROOT, "worker", "index.js")
 
 TYPES = {
     ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
-    ".js": "text/javascript; charset=utf-8", ".png": "image/png", ".jpg": "image/jpeg",
+    ".js": "text/javascript; charset=utf-8", ".png": "image/png", ".pdf": "application/pdf", ".jpg": "image/jpeg",
     ".jpeg": "image/jpeg", ".gif": "image/gif", ".svg": "image/svg+xml", ".webp": "image/webp",
     ".ico": "image/x-icon", ".txt": "text/plain; charset=utf-8",
 }

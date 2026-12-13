@@ -12,11 +12,13 @@ sunshine-yellow calls to action, pill buttons, split hero, circular image crops.
 public/            The finished site: open public/index.html or deploy this folder
   assets/css/      Theme stylesheet (site.css)
   assets/js/       Mobile menu + scroll reveal (main.js)
-  assets/img/      Images imported from the original site
+  assets/img/      Images imported from the original site (eh/ = EmPowering Households)
+  files/eh/        EmPowering Households PDFs (guides, flyers, training notes)
 content/           Cleaned page bodies, one HTML fragment per page
 templates/         base.html (header/footer), page.html (inner pages), home.html
 scripts/
   import_content.py  Pulls page bodies out of saved WordPress pages and cleans them
+  import_squarespace.py  One-off importer for the EmPowering Renters Squarespace pages
   build.py           Renders templates + content into public/ (stdlib only)
   gen_worker.py      Generates worker/index.js, which serves public/ on Cloudflare Workers
 ```
@@ -43,7 +45,8 @@ Then open http://localhost:8000.
 
 The site is live on Cloudflare Workers at https://energeticcommunities.antbvg.workers.dev.
 The Worker bundles every file in `public/` into the script (`worker/index.js`,
-generated), so no separate asset upload is needed. To redeploy after changes:
+generated), so no separate asset upload is needed. The bundle is about 6 MB
+gzipped, mostly PDFs; Cloudflare's limit is 10 MB on paid plans and 3 MB on free plans. To redeploy after changes:
 
 ```bash
 python3 scripts/build.py && python3 scripts/gen_worker.py
@@ -67,6 +70,18 @@ GitHub Pages or Netlify with `public` as the output directory.
   "Sign Up to Updates" with real forms once a membership and mailing-list service is chosen.
 - [ ] Update the privacy policy: it still says the site uses Google Analytics and
   Squarespace, which is no longer true.
+
+- [ ] **EmPowering Households PDFs** still carry the EmPowering Renters name and
+  Tenants Queensland contact details (they were copied as-is). Re-export them from
+  the source files with the new name if wanted.
+- [ ] Decide who answers "Get support from our team" requests. These buttons now go
+  to the Contact Us page; on the old site they went to the Tenants Queensland team.
+- [ ] The training-module slides are Canva view links. Check they stay public, or
+  export the decks to PDF and add them to `public/files/eh/`.
+- [ ] Not carried over from the Squarespace site: the "Know your power" lunchtime
+  session page (dated October 2025), contact forms, the Tenants Queensland privacy
+  policy, the accessibility toolbar page, and unfinished template pages (Programs,
+  Little/Big Kids).
 
 ## Notes
 

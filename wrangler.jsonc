@@ -6,6 +6,6 @@
   "workers_dev": true,
   "rules": [
     { "type": "Text", "globs": ["**/*.html", "**/*.css", "**/main.js"] },
-    { "type": "Data", "fallthrough": false, "globs": ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp", "**/*.ico"] }
+    { "type": "Data", "fallthrough": false, "globs": ["**/*.png", "**/*.jpg", "**/*.jpeg", "**/*.gif", "**/*.webp", "**/*.ico", "**/*.pdf"] }
   ]
 }

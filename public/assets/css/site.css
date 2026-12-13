@@ -102,7 +102,7 @@ a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
   .header-cta .btn-outline-dark { display: none; }
   .main-nav a { padding: 10px 10px; font-size: 14.5px; }
 }
-@media (max-width: 1060px) {
+@media (max-width: 1300px) {
   .nav-toggle {
     display: inline-flex; align-items: center; gap: 8px;
     background: var(--green); color: var(--cream); border: 0; border-radius: 999px;
@@ -125,7 +125,7 @@ a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
   .main-nav .sub a { font-size: 15.5px; opacity: .85; }
   .main-nav .mobile-cta { display: flex; gap: 10px; margin-top: 20px; padding: 0 16px; flex-wrap: wrap; }
 }
-@media (min-width: 1061px) { .main-nav .mobile-cta { display: none; } }
+@media (min-width: 1301px) { .main-nav .mobile-cta { display: none; } }
 
 /* ---------- Home hero (split: dark panel + photo) ---------- */
 .hero { display: grid; grid-template-columns: 1fr 1fr; min-height: min(78vh, 760px); background: var(--green-deep); color: var(--cream); }
@@ -335,7 +335,7 @@ a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
 .section-dark .pillar .ico { background: var(--yellow); color: var(--green-deep); }
 @media (max-width: 1360px) { .header-cta .btn-outline-dark { display: none; } }
 @media (max-width: 1180px) { .brand-text { display: none; } }
-@media (max-width: 1060px) { .brand-text { display: flex; } }
+@media (max-width: 1300px) { .brand-text { display: flex; } }
 .brand { flex-shrink: 0; }
 .brand-text strong, .brand-text span { white-space: nowrap; }
 .main-nav > ul { gap: 0; }
@@ -349,7 +349,7 @@ a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
   .nav-toggle { padding: 10px 16px; }
   .header-inner { gap: 12px; }
 }
-@media (max-width: 1060px) {
+@media (max-width: 1300px) {
   .site-header { backdrop-filter: none; background: var(--cream); }
   .main-nav { inset: auto 0 auto 0; top: 84px; height: calc(100dvh - 84px); }
 }
@@ -432,3 +432,26 @@ a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
 @media (max-width: 480px) { .contact-list { grid-template-columns: 1fr; gap: 2px; } .contact-list dd { margin-bottom: 12px; } }
 .prose h2, .prose ol.principles, .prose ol.recommendations { clear: both; }
 .prose .wp-caption.aligncenter img { max-width: 420px; margin-inline: auto; }
+
+/* EmPowering Households section */
+.prose .cards { margin: 24px 0 40px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.prose .card, .prose .card:hover { text-decoration: none; }
+.prose .card-media img { margin: 0; border-radius: 0; max-width: none; }
+.prose .card h3 { font-size: 20px; margin-top: 0; }
+.prose .card p { font-size: 15px; }
+.prose h3 { clear: both; }
+.prose figure.alignright img { width: 100%; height: auto; }
+.prose p.note:first-child, .prose ul + .note, .prose p + .note { margin-top: 0; }
+.video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; margin: 20px 0 36px; }
+.video-card h3 { font-size: 17px; margin: 10px 0 0; }
+.video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius); overflow: hidden; background: var(--green-dark); }
+.video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.prose ul.downloads { list-style: none; padding: 0; margin: 12px 0 36px; }
+.prose ul.downloads li { padding: 14px 0 14px 34px; border-bottom: 1px solid var(--line); position: relative; margin: 0; }
+.prose ul.downloads li::before { content: "PDF"; position: absolute; left: 0; top: 17px; font-size: 10px; font-weight: 700; letter-spacing: .5px; color: var(--cream); background: var(--green); border-radius: 4px; padding: 2px 4px; }
+.prose ul.downloads a { font-weight: 600; }
+.file-meta { display: block; font-size: 14px; color: var(--muted); }
+.prose td:last-child, .prose th:last-child { text-align: right; }
+/* Seven top-level menu items: drop the brand text and tighten the links on narrower desktops */
+@media (min-width: 1301px) { .brand-text, .header-cta .btn-outline-dark { display: none; } }
+@media (min-width: 1301px) and (max-width: 1480px) { .main-nav a { padding: 10px 9px; font-size: 14.5px; } .header-cta .btn { padding-inline: 18px; } }
