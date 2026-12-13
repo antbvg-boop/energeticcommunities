@@ -65,8 +65,6 @@ GitHub Pages or Netlify with `public` as the output directory.
   page asks people to email core@energeticcommunities.org.au to donate.
 - [ ] Replace the bank-transfer-only membership sign-up and the email link on
   "Sign Up to Updates" with real forms once a membership and mailing-list service is chosen.
-- [ ] Update the privacy policy: it still says the site uses Google Analytics and
-  Squarespace, which is no longer true.
 
 - [ ] **EmPowering Households PDFs** still carry the EmPowering Renters name and
   Tenants Queensland contact details (they were copied as-is). Re-export them from
