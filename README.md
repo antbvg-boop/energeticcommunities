@@ -61,11 +61,8 @@ GitHub Pages or Netlify with `public` as the output directory.
 
 ## To do
 
-- [ ] **Fix the Donate link.** The "Donate" link on the Take Action page
-  (`content/take-action.html`) points to
-  `https://www.energeticcommunities.org.au/take-action/donate/`, which no longer
-  exists (page not found). The link stays for now; point it at a working donation page
-  (for example Stripe, PayPal or GiveNow), then rebuild and redeploy.
+- [ ] Set up online donations (for example Stripe, PayPal or GiveNow). For now the Take Action
+  page asks people to email core@energeticcommunities.org.au to donate.
 - [ ] Replace the bank-transfer-only membership sign-up and the email link on
   "Sign Up to Updates" with real forms once a membership and mailing-list service is chosen.
 - [ ] Update the privacy policy: it still says the site uses Google Analytics and
