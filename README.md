@@ -66,9 +66,11 @@ GitHub Pages or Netlify with `public` as the output directory.
 - [ ] Replace the bank-transfer-only membership sign-up and the email link on
   "Sign Up to Updates" with real forms once a membership and mailing-list service is chosen.
 
-- [ ] **EmPowering Households PDFs** still carry the EmPowering Renters name and
-  Tenants Queensland contact details (they were copied as-is). Re-export them from
-  the source files with the new name if wanted.
+- [ ] **PDF links need the domain.** The EmPowering Households PDFs were rebranded
+  (Energetic Communities logo, 0413 114 860, core@energeticcommunities.org.au, credit line
+  for the original EmPowering Renters project). Their printed web addresses point to
+  `www.energeticcommunities.org.au/...html` pages, which only work once this site is
+  served on that domain.
 - [ ] Decide who answers "Get support from our team" requests. These buttons now go
   to the Contact Us page; on the old site they went to the Tenants Queensland team.
 - [ ] The training-module slides are Canva view links. Check they stay public, or
