@@ -2,261 +2,271 @@
 import f0 from "../public/404.html";
 import f1 from "../public/appliance-star-ratings.html";
 import f2 from "../public/assets/css/site.css";
-import f3 from "../public/assets/img/20-e1729224438306-253x300.jpeg";
-import f4 from "../public/assets/img/78840350_645042972910241_6424306485290860544_n-300x225.jpg";
-import f5 from "../public/assets/img/C4CE-Logo.png";
-import f6 from "../public/assets/img/CORE-How-it-works-1024x620.png";
-import f7 from "../public/assets/img/CPA-logo.png";
-import f8 from "../public/assets/img/Charge-Up-QCOSS-proj-heading.png";
-import f9 from "../public/assets/img/CommunityResilience_LR.jpg";
-import f10 from "../public/assets/img/Deaths-from-Natural-Hazzards-300x272.png";
-import f11 from "../public/assets/img/ERlogolandscape.png";
-import f12 from "../public/assets/img/Energy-Hierarchy.jpg";
-import f13 from "../public/assets/img/Healthy_Homes_for_Renters_Logo_smaller-300x119.png";
-import f14 from "../public/assets/img/How-TO-Guide-2017-212x300.png";
-import f15 from "../public/assets/img/IMG_1546-300x225.jpg";
-import f16 from "../public/assets/img/IMG_3303-300x169.jpg";
-import f17 from "../public/assets/img/MRFQ-generic-graphics-01-1-300x130.png";
-import f18 from "../public/assets/img/NCES-1-210x300.jpg";
-import f19 from "../public/assets/img/Rob-Farago-200x300.jpg";
-import f20 from "../public/assets/img/SFR2-1-e1744002281836.png";
-import f21 from "../public/assets/img/andrii-leonov-MnEgQdlA0Uo-unsplash-225x300.jpg";
-import f22 from "../public/assets/img/antbio3-235x300.jpg";
-import f23 from "../public/assets/img/audrey_headshot-260x300.jpg";
-import f24 from "../public/assets/img/big-IMG_1546.jpg";
-import f25 from "../public/assets/img/big-IMG_3303.jpg";
-import f26 from "../public/assets/img/big-andrii-leonov-MnEgQdlA0Uo-unsplash.jpg";
-import f27 from "../public/assets/img/big-energy-efficient-g2e897677b_1280.jpg";
-import f28 from "../public/assets/img/big-patrick-perkins-3wylDrjxH-E-unsplash.jpg";
-import f29 from "../public/assets/img/big-vivint-solar-9CalgkSRZb8-unsplash.jpg";
-import f30 from "../public/assets/img/clare.png";
-import f31 from "../public/assets/img/eh/appliances.jpg";
-import f32 from "../public/assets/img/eh/best-for-flat-tariff.png";
-import f33 from "../public/assets/img/eh/best-for-time-of-use-tariff.png";
-import f34 from "../public/assets/img/eh/better-deal.jpg";
-import f35 from "../public/assets/img/eh/bill-confused.jpg";
-import f36 from "../public/assets/img/eh/concession-cards.png";
-import f37 from "../public/assets/img/eh/concessions-thinking.jpg";
-import f38 from "../public/assets/img/eh/energy-rating-climate-zones.png";
-import f39 from "../public/assets/img/eh/energy-rating-labels.png";
-import f40 from "../public/assets/img/eh/family-cheering.jpg";
-import f41 from "../public/assets/img/eh/fridge-new.jpg";
-import f42 from "../public/assets/img/eh/keep-cool.jpg";
-import f43 from "../public/assets/img/eh/load-shifting.png";
-import f44 from "../public/assets/img/eh/magnifying-glass.jpg";
-import f45 from "../public/assets/img/eh/meter-digital.png";
-import f46 from "../public/assets/img/eh/meter-smart.png";
-import f47 from "../public/assets/img/eh/meter-types.png";
-import f48 from "../public/assets/img/eh/meter-wheel-reading.png";
-import f49 from "../public/assets/img/eh/mould-prevention-tips.png";
-import f50 from "../public/assets/img/eh/mould-science.png";
-import f51 from "../public/assets/img/eh/no-interest-loans.png";
-import f52 from "../public/assets/img/eh/on-off.png";
-import f53 from "../public/assets/img/eh/reach-for-the-stars.jpg";
-import f54 from "../public/assets/img/eh/save-money.jpg";
-import f55 from "../public/assets/img/eh/tariff-controlled-load-1.png";
-import f56 from "../public/assets/img/eh/tariff-controlled-load-2.png";
-import f57 from "../public/assets/img/eh/tariff-demand.png";
-import f58 from "../public/assets/img/eh/tariff-flat.png";
-import f59 from "../public/assets/img/eh/tariff-time-of-use.png";
-import f60 from "../public/assets/img/eh/water-rating-label.png";
-import f61 from "../public/assets/img/energy-efficient-g2e897677b_1280-300x200.jpg";
-import f62 from "../public/assets/img/favicon.png";
-import f63 from "../public/assets/img/headshot_ud-225x300.jpg";
-import f64 from "../public/assets/img/image-300x160.jpg";
-import f65 from "../public/assets/img/img_7550-300x200.jpg";
-import f66 from "../public/assets/img/img_7550.jpg";
-import f67 from "../public/assets/img/logo-full.png";
-import f68 from "../public/assets/img/logo-mark.png";
-import f69 from "../public/assets/img/patrick-perkins-3wylDrjxH-E-unsplash-300x223.jpg";
-import f70 from "../public/assets/img/unnamed-300x300.jpg";
-import f71 from "../public/assets/img/vivint-solar-9CalgkSRZb8-unsplash-200x300.jpg";
-import f72 from "../public/assets/img/wind-farm-Raglan-NZ2-300x115.png";
-import f73 from "../public/assets/js/main.js";
-import f74 from "../public/association-rules.html";
-import f75 from "../public/community-energy.html";
-import f76 from "../public/consumer-research.html";
-import f77 from "../public/contact-us.html";
-import f78 from "../public/empowering-households.html";
-import f79 from "../public/energy-concessions.html";
-import f80 from "../public/energy-literacy.html";
-import f81 from "../public/feedback-on-the-10-year-energy-jobs-plan.html";
-import f82 from "../public/files/eh/appliances-reach-for-the-stars.pdf";
-import f83 from "../public/files/eh/bill-explainer-ergon.pdf";
-import f84 from "../public/files/eh/bill-explainer-south-east-queensland.pdf";
-import f85 from "../public/files/eh/energy-concessions.pdf";
-import f86 from "../public/files/eh/home-energy-tune-up-checklist.pdf";
-import f87 from "../public/files/eh/home-energy-tune-up-notes.pdf";
-import f88 from "../public/files/eh/how-to-choose-a-tariff.pdf";
-import f89 from "../public/files/eh/how-to-get-a-better-energy-deal.pdf";
-import f90 from "../public/files/eh/how-to-keep-cool.pdf";
-import f91 from "../public/files/eh/module-1-energy-transition-notes.pdf";
-import f92 from "../public/files/eh/module-2-energy-and-wellbeing-notes.pdf";
-import f93 from "../public/files/eh/module-3-are-you-paying-too-much-notes.pdf";
-import f94 from "../public/files/eh/module-4-what-can-i-do-at-home-notes.pdf";
-import f95 from "../public/files/eh/module-5-future-of-electricity-notes.pdf";
-import f96 from "../public/files/eh/module-6-information-good-bad-ugly-notes.pdf";
-import f97 from "../public/files/eh/mould-science-and-hunting-tips.pdf";
-import f98 from "../public/files/eh/reading-your-electricity-meter.pdf";
-import f99 from "../public/files/eh/save-energy-save-money-tips.pdf";
-import f100 from "../public/foodconnect-shed.html";
-import f101 from "../public/get-updates.html";
-import f102 from "../public/getting-a-better-energy-deal.html";
-import f103 from "../public/home-energy-tools.html";
-import f104 from "../public/household-energy-downloads.html";
-import f105 from "../public/how-to-choose-a-tariff.html";
-import f106 from "../public/how-to-keep-cool.html";
-import f107 from "../public/how-to-videos.html";
-import f108 from "../public/index.html";
-import f109 from "../public/its-time-for-rental-reforms.html";
-import f110 from "../public/key-organisations-and-documents.html";
-import f111 from "../public/livable-homes-for-all.html";
-import f112 from "../public/make-renting-fair-in-queensland.html";
-import f113 from "../public/mandatory-energy-standards-for-rentals.html";
-import f114 from "../public/membership.html";
-import f115 from "../public/mould-and-your-home.html";
-import f116 from "../public/no-interest-loans.html";
-import f117 from "../public/privacy-policy.html";
-import f118 from "../public/reading-your-meter.html";
-import f119 from "../public/save-energy-save-money.html";
-import f120 from "../public/sign-acoss-declaration.html";
-import f121 from "../public/solar-for-rentals-principles.html";
-import f122 from "../public/solar-for-rentals.html";
-import f123 from "../public/take-action.html";
-import f124 from "../public/training-modules.html";
-import f125 from "../public/understanding-your-electricity-bill.html";
-import f126 from "../public/what-do-tariffs-mean.html";
-import f127 from "../public/who-are-we.html";
+import f3 from "../public/assets/fonts/OFL.txt";
+import f4 from "../public/assets/fonts/figtree-italic-latin-ext.woff2";
+import f5 from "../public/assets/fonts/figtree-italic-latin.woff2";
+import f6 from "../public/assets/fonts/figtree-latin-ext.woff2";
+import f7 from "../public/assets/fonts/figtree-latin.woff2";
+import f8 from "../public/assets/img/20-e1729224438306-253x300.jpeg";
+import f9 from "../public/assets/img/78840350_645042972910241_6424306485290860544_n-300x225.jpg";
+import f10 from "../public/assets/img/C4CE-Logo.png";
+import f11 from "../public/assets/img/CORE-How-it-works-1024x620.png";
+import f12 from "../public/assets/img/CPA-logo.png";
+import f13 from "../public/assets/img/Charge-Up-QCOSS-proj-heading.png";
+import f14 from "../public/assets/img/CommunityResilience_LR.jpg";
+import f15 from "../public/assets/img/Deaths-from-Natural-Hazzards-300x272.png";
+import f16 from "../public/assets/img/ERlogolandscape.png";
+import f17 from "../public/assets/img/Energy-Hierarchy.jpg";
+import f18 from "../public/assets/img/Healthy_Homes_for_Renters_Logo_smaller-300x119.png";
+import f19 from "../public/assets/img/How-TO-Guide-2017-212x300.png";
+import f20 from "../public/assets/img/IMG_1546-300x225.jpg";
+import f21 from "../public/assets/img/IMG_3303-300x169.jpg";
+import f22 from "../public/assets/img/MRFQ-generic-graphics-01-1-300x130.png";
+import f23 from "../public/assets/img/NCES-1-210x300.jpg";
+import f24 from "../public/assets/img/Rob-Farago-200x300.jpg";
+import f25 from "../public/assets/img/SFR2-1-e1744002281836.png";
+import f26 from "../public/assets/img/andrii-leonov-MnEgQdlA0Uo-unsplash-225x300.jpg";
+import f27 from "../public/assets/img/antbio3-235x300.jpg";
+import f28 from "../public/assets/img/audrey_headshot-260x300.jpg";
+import f29 from "../public/assets/img/big-IMG_1546.jpg";
+import f30 from "../public/assets/img/big-IMG_3303.jpg";
+import f31 from "../public/assets/img/big-andrii-leonov-MnEgQdlA0Uo-unsplash.jpg";
+import f32 from "../public/assets/img/big-energy-efficient-g2e897677b_1280.jpg";
+import f33 from "../public/assets/img/big-patrick-perkins-3wylDrjxH-E-unsplash.jpg";
+import f34 from "../public/assets/img/big-vivint-solar-9CalgkSRZb8-unsplash.jpg";
+import f35 from "../public/assets/img/clare.png";
+import f36 from "../public/assets/img/eh/appliances.jpg";
+import f37 from "../public/assets/img/eh/best-for-flat-tariff.png";
+import f38 from "../public/assets/img/eh/best-for-time-of-use-tariff.png";
+import f39 from "../public/assets/img/eh/better-deal.jpg";
+import f40 from "../public/assets/img/eh/bill-confused.jpg";
+import f41 from "../public/assets/img/eh/concession-cards.png";
+import f42 from "../public/assets/img/eh/concessions-thinking.jpg";
+import f43 from "../public/assets/img/eh/energy-rating-climate-zones.png";
+import f44 from "../public/assets/img/eh/energy-rating-labels.png";
+import f45 from "../public/assets/img/eh/family-cheering.jpg";
+import f46 from "../public/assets/img/eh/fridge-new.jpg";
+import f47 from "../public/assets/img/eh/keep-cool.jpg";
+import f48 from "../public/assets/img/eh/load-shifting.png";
+import f49 from "../public/assets/img/eh/magnifying-glass.jpg";
+import f50 from "../public/assets/img/eh/meter-digital.png";
+import f51 from "../public/assets/img/eh/meter-smart.png";
+import f52 from "../public/assets/img/eh/meter-types.png";
+import f53 from "../public/assets/img/eh/meter-wheel-reading.png";
+import f54 from "../public/assets/img/eh/mould-prevention-tips.png";
+import f55 from "../public/assets/img/eh/mould-science.png";
+import f56 from "../public/assets/img/eh/no-interest-loans.png";
+import f57 from "../public/assets/img/eh/on-off.png";
+import f58 from "../public/assets/img/eh/reach-for-the-stars.jpg";
+import f59 from "../public/assets/img/eh/save-money.jpg";
+import f60 from "../public/assets/img/eh/tariff-controlled-load-1.png";
+import f61 from "../public/assets/img/eh/tariff-controlled-load-2.png";
+import f62 from "../public/assets/img/eh/tariff-demand.png";
+import f63 from "../public/assets/img/eh/tariff-flat.png";
+import f64 from "../public/assets/img/eh/tariff-time-of-use.png";
+import f65 from "../public/assets/img/eh/water-rating-label.png";
+import f66 from "../public/assets/img/energy-efficient-g2e897677b_1280-300x200.jpg";
+import f67 from "../public/assets/img/favicon.png";
+import f68 from "../public/assets/img/headshot_ud-225x300.jpg";
+import f69 from "../public/assets/img/image-300x160.jpg";
+import f70 from "../public/assets/img/img_7550-300x200.jpg";
+import f71 from "../public/assets/img/img_7550.jpg";
+import f72 from "../public/assets/img/logo-full.png";
+import f73 from "../public/assets/img/logo-mark.png";
+import f74 from "../public/assets/img/patrick-perkins-3wylDrjxH-E-unsplash-300x223.jpg";
+import f75 from "../public/assets/img/unnamed-300x300.jpg";
+import f76 from "../public/assets/img/vivint-solar-9CalgkSRZb8-unsplash-200x300.jpg";
+import f77 from "../public/assets/img/wind-farm-Raglan-NZ2-300x115.png";
+import f78 from "../public/assets/js/main.js";
+import f79 from "../public/association-rules.html";
+import f80 from "../public/community-energy.html";
+import f81 from "../public/consumer-research.html";
+import f82 from "../public/contact-us.html";
+import f83 from "../public/empowering-households.html";
+import f84 from "../public/energy-concessions.html";
+import f85 from "../public/energy-literacy.html";
+import f86 from "../public/feedback-on-the-10-year-energy-jobs-plan.html";
+import f87 from "../public/files/eh/appliances-reach-for-the-stars.pdf";
+import f88 from "../public/files/eh/bill-explainer-ergon.pdf";
+import f89 from "../public/files/eh/bill-explainer-south-east-queensland.pdf";
+import f90 from "../public/files/eh/energy-concessions.pdf";
+import f91 from "../public/files/eh/home-energy-tune-up-checklist.pdf";
+import f92 from "../public/files/eh/home-energy-tune-up-notes.pdf";
+import f93 from "../public/files/eh/how-to-choose-a-tariff.pdf";
+import f94 from "../public/files/eh/how-to-get-a-better-energy-deal.pdf";
+import f95 from "../public/files/eh/how-to-keep-cool.pdf";
+import f96 from "../public/files/eh/module-1-energy-transition-notes.pdf";
+import f97 from "../public/files/eh/module-2-energy-and-wellbeing-notes.pdf";
+import f98 from "../public/files/eh/module-3-are-you-paying-too-much-notes.pdf";
+import f99 from "../public/files/eh/module-4-what-can-i-do-at-home-notes.pdf";
+import f100 from "../public/files/eh/module-5-future-of-electricity-notes.pdf";
+import f101 from "../public/files/eh/module-6-information-good-bad-ugly-notes.pdf";
+import f102 from "../public/files/eh/mould-science-and-hunting-tips.pdf";
+import f103 from "../public/files/eh/reading-your-electricity-meter.pdf";
+import f104 from "../public/files/eh/save-energy-save-money-tips.pdf";
+import f105 from "../public/foodconnect-shed.html";
+import f106 from "../public/get-updates.html";
+import f107 from "../public/getting-a-better-energy-deal.html";
+import f108 from "../public/home-energy-tools.html";
+import f109 from "../public/household-energy-downloads.html";
+import f110 from "../public/how-to-choose-a-tariff.html";
+import f111 from "../public/how-to-keep-cool.html";
+import f112 from "../public/how-to-videos.html";
+import f113 from "../public/index.html";
+import f114 from "../public/its-time-for-rental-reforms.html";
+import f115 from "../public/key-organisations-and-documents.html";
+import f116 from "../public/livable-homes-for-all.html";
+import f117 from "../public/make-renting-fair-in-queensland.html";
+import f118 from "../public/mandatory-energy-standards-for-rentals.html";
+import f119 from "../public/membership.html";
+import f120 from "../public/mould-and-your-home.html";
+import f121 from "../public/no-interest-loans.html";
+import f122 from "../public/privacy-policy.html";
+import f123 from "../public/reading-your-meter.html";
+import f124 from "../public/save-energy-save-money.html";
+import f125 from "../public/sign-acoss-declaration.html";
+import f126 from "../public/solar-for-rentals-principles.html";
+import f127 from "../public/solar-for-rentals.html";
+import f128 from "../public/take-action.html";
+import f129 from "../public/training-modules.html";
+import f130 from "../public/understanding-your-electricity-bill.html";
+import f131 from "../public/what-do-tariffs-mean.html";
+import f132 from "../public/who-are-we.html";
 
 const FILES = {
   "/404.html": [f0, "text/html; charset=utf-8"],
   "/appliance-star-ratings.html": [f1, "text/html; charset=utf-8"],
   "/assets/css/site.css": [f2, "text/css; charset=utf-8"],
-  "/assets/img/20-e1729224438306-253x300.jpeg": [f3, "image/jpeg"],
-  "/assets/img/78840350_645042972910241_6424306485290860544_n-300x225.jpg": [f4, "image/jpeg"],
-  "/assets/img/C4CE-Logo.png": [f5, "image/png"],
-  "/assets/img/CORE-How-it-works-1024x620.png": [f6, "image/png"],
-  "/assets/img/CPA-logo.png": [f7, "image/png"],
-  "/assets/img/Charge-Up-QCOSS-proj-heading.png": [f8, "image/png"],
-  "/assets/img/CommunityResilience_LR.jpg": [f9, "image/jpeg"],
-  "/assets/img/Deaths-from-Natural-Hazzards-300x272.png": [f10, "image/png"],
-  "/assets/img/ERlogolandscape.png": [f11, "image/png"],
-  "/assets/img/Energy-Hierarchy.jpg": [f12, "image/jpeg"],
-  "/assets/img/Healthy_Homes_for_Renters_Logo_smaller-300x119.png": [f13, "image/png"],
-  "/assets/img/How-TO-Guide-2017-212x300.png": [f14, "image/png"],
-  "/assets/img/IMG_1546-300x225.jpg": [f15, "image/jpeg"],
-  "/assets/img/IMG_3303-300x169.jpg": [f16, "image/jpeg"],
-  "/assets/img/MRFQ-generic-graphics-01-1-300x130.png": [f17, "image/png"],
-  "/assets/img/NCES-1-210x300.jpg": [f18, "image/jpeg"],
-  "/assets/img/Rob-Farago-200x300.jpg": [f19, "image/jpeg"],
-  "/assets/img/SFR2-1-e1744002281836.png": [f20, "image/png"],
-  "/assets/img/andrii-leonov-MnEgQdlA0Uo-unsplash-225x300.jpg": [f21, "image/jpeg"],
-  "/assets/img/antbio3-235x300.jpg": [f22, "image/jpeg"],
-  "/assets/img/audrey_headshot-260x300.jpg": [f23, "image/jpeg"],
-  "/assets/img/big-IMG_1546.jpg": [f24, "image/jpeg"],
-  "/assets/img/big-IMG_3303.jpg": [f25, "image/jpeg"],
-  "/assets/img/big-andrii-leonov-MnEgQdlA0Uo-unsplash.jpg": [f26, "image/jpeg"],
-  "/assets/img/big-energy-efficient-g2e897677b_1280.jpg": [f27, "image/jpeg"],
-  "/assets/img/big-patrick-perkins-3wylDrjxH-E-unsplash.jpg": [f28, "image/jpeg"],
-  "/assets/img/big-vivint-solar-9CalgkSRZb8-unsplash.jpg": [f29, "image/jpeg"],
-  "/assets/img/clare.png": [f30, "image/png"],
-  "/assets/img/eh/appliances.jpg": [f31, "image/jpeg"],
-  "/assets/img/eh/best-for-flat-tariff.png": [f32, "image/png"],
-  "/assets/img/eh/best-for-time-of-use-tariff.png": [f33, "image/png"],
-  "/assets/img/eh/better-deal.jpg": [f34, "image/jpeg"],
-  "/assets/img/eh/bill-confused.jpg": [f35, "image/jpeg"],
-  "/assets/img/eh/concession-cards.png": [f36, "image/png"],
-  "/assets/img/eh/concessions-thinking.jpg": [f37, "image/jpeg"],
-  "/assets/img/eh/energy-rating-climate-zones.png": [f38, "image/png"],
-  "/assets/img/eh/energy-rating-labels.png": [f39, "image/png"],
-  "/assets/img/eh/family-cheering.jpg": [f40, "image/jpeg"],
-  "/assets/img/eh/fridge-new.jpg": [f41, "image/jpeg"],
-  "/assets/img/eh/keep-cool.jpg": [f42, "image/jpeg"],
-  "/assets/img/eh/load-shifting.png": [f43, "image/png"],
-  "/assets/img/eh/magnifying-glass.jpg": [f44, "image/jpeg"],
-  "/assets/img/eh/meter-digital.png": [f45, "image/png"],
-  "/assets/img/eh/meter-smart.png": [f46, "image/png"],
-  "/assets/img/eh/meter-types.png": [f47, "image/png"],
-  "/assets/img/eh/meter-wheel-reading.png": [f48, "image/png"],
-  "/assets/img/eh/mould-prevention-tips.png": [f49, "image/png"],
-  "/assets/img/eh/mould-science.png": [f50, "image/png"],
-  "/assets/img/eh/no-interest-loans.png": [f51, "image/png"],
-  "/assets/img/eh/on-off.png": [f52, "image/png"],
-  "/assets/img/eh/reach-for-the-stars.jpg": [f53, "image/jpeg"],
-  "/assets/img/eh/save-money.jpg": [f54, "image/jpeg"],
-  "/assets/img/eh/tariff-controlled-load-1.png": [f55, "image/png"],
-  "/assets/img/eh/tariff-controlled-load-2.png": [f56, "image/png"],
-  "/assets/img/eh/tariff-demand.png": [f57, "image/png"],
-  "/assets/img/eh/tariff-flat.png": [f58, "image/png"],
-  "/assets/img/eh/tariff-time-of-use.png": [f59, "image/png"],
-  "/assets/img/eh/water-rating-label.png": [f60, "image/png"],
-  "/assets/img/energy-efficient-g2e897677b_1280-300x200.jpg": [f61, "image/jpeg"],
-  "/assets/img/favicon.png": [f62, "image/png"],
-  "/assets/img/headshot_ud-225x300.jpg": [f63, "image/jpeg"],
-  "/assets/img/image-300x160.jpg": [f64, "image/jpeg"],
-  "/assets/img/img_7550-300x200.jpg": [f65, "image/jpeg"],
-  "/assets/img/img_7550.jpg": [f66, "image/jpeg"],
-  "/assets/img/logo-full.png": [f67, "image/png"],
-  "/assets/img/logo-mark.png": [f68, "image/png"],
-  "/assets/img/patrick-perkins-3wylDrjxH-E-unsplash-300x223.jpg": [f69, "image/jpeg"],
-  "/assets/img/unnamed-300x300.jpg": [f70, "image/jpeg"],
-  "/assets/img/vivint-solar-9CalgkSRZb8-unsplash-200x300.jpg": [f71, "image/jpeg"],
-  "/assets/img/wind-farm-Raglan-NZ2-300x115.png": [f72, "image/png"],
-  "/assets/js/main.js": [f73, "text/javascript; charset=utf-8"],
-  "/association-rules.html": [f74, "text/html; charset=utf-8"],
-  "/community-energy.html": [f75, "text/html; charset=utf-8"],
-  "/consumer-research.html": [f76, "text/html; charset=utf-8"],
-  "/contact-us.html": [f77, "text/html; charset=utf-8"],
-  "/empowering-households.html": [f78, "text/html; charset=utf-8"],
-  "/energy-concessions.html": [f79, "text/html; charset=utf-8"],
-  "/energy-literacy.html": [f80, "text/html; charset=utf-8"],
-  "/feedback-on-the-10-year-energy-jobs-plan.html": [f81, "text/html; charset=utf-8"],
-  "/files/eh/appliances-reach-for-the-stars.pdf": [f82, "application/pdf"],
-  "/files/eh/bill-explainer-ergon.pdf": [f83, "application/pdf"],
-  "/files/eh/bill-explainer-south-east-queensland.pdf": [f84, "application/pdf"],
-  "/files/eh/energy-concessions.pdf": [f85, "application/pdf"],
-  "/files/eh/home-energy-tune-up-checklist.pdf": [f86, "application/pdf"],
-  "/files/eh/home-energy-tune-up-notes.pdf": [f87, "application/pdf"],
-  "/files/eh/how-to-choose-a-tariff.pdf": [f88, "application/pdf"],
-  "/files/eh/how-to-get-a-better-energy-deal.pdf": [f89, "application/pdf"],
-  "/files/eh/how-to-keep-cool.pdf": [f90, "application/pdf"],
-  "/files/eh/module-1-energy-transition-notes.pdf": [f91, "application/pdf"],
-  "/files/eh/module-2-energy-and-wellbeing-notes.pdf": [f92, "application/pdf"],
-  "/files/eh/module-3-are-you-paying-too-much-notes.pdf": [f93, "application/pdf"],
-  "/files/eh/module-4-what-can-i-do-at-home-notes.pdf": [f94, "application/pdf"],
-  "/files/eh/module-5-future-of-electricity-notes.pdf": [f95, "application/pdf"],
-  "/files/eh/module-6-information-good-bad-ugly-notes.pdf": [f96, "application/pdf"],
-  "/files/eh/mould-science-and-hunting-tips.pdf": [f97, "application/pdf"],
-  "/files/eh/reading-your-electricity-meter.pdf": [f98, "application/pdf"],
-  "/files/eh/save-energy-save-money-tips.pdf": [f99, "application/pdf"],
-  "/foodconnect-shed.html": [f100, "text/html; charset=utf-8"],
-  "/get-updates.html": [f101, "text/html; charset=utf-8"],
-  "/getting-a-better-energy-deal.html": [f102, "text/html; charset=utf-8"],
-  "/home-energy-tools.html": [f103, "text/html; charset=utf-8"],
-  "/household-energy-downloads.html": [f104, "text/html; charset=utf-8"],
-  "/how-to-choose-a-tariff.html": [f105, "text/html; charset=utf-8"],
-  "/how-to-keep-cool.html": [f106, "text/html; charset=utf-8"],
-  "/how-to-videos.html": [f107, "text/html; charset=utf-8"],
-  "/index.html": [f108, "text/html; charset=utf-8"],
-  "/its-time-for-rental-reforms.html": [f109, "text/html; charset=utf-8"],
-  "/key-organisations-and-documents.html": [f110, "text/html; charset=utf-8"],
-  "/livable-homes-for-all.html": [f111, "text/html; charset=utf-8"],
-  "/make-renting-fair-in-queensland.html": [f112, "text/html; charset=utf-8"],
-  "/mandatory-energy-standards-for-rentals.html": [f113, "text/html; charset=utf-8"],
-  "/membership.html": [f114, "text/html; charset=utf-8"],
-  "/mould-and-your-home.html": [f115, "text/html; charset=utf-8"],
-  "/no-interest-loans.html": [f116, "text/html; charset=utf-8"],
-  "/privacy-policy.html": [f117, "text/html; charset=utf-8"],
-  "/reading-your-meter.html": [f118, "text/html; charset=utf-8"],
-  "/save-energy-save-money.html": [f119, "text/html; charset=utf-8"],
-  "/sign-acoss-declaration.html": [f120, "text/html; charset=utf-8"],
-  "/solar-for-rentals-principles.html": [f121, "text/html; charset=utf-8"],
-  "/solar-for-rentals.html": [f122, "text/html; charset=utf-8"],
-  "/take-action.html": [f123, "text/html; charset=utf-8"],
-  "/training-modules.html": [f124, "text/html; charset=utf-8"],
-  "/understanding-your-electricity-bill.html": [f125, "text/html; charset=utf-8"],
-  "/what-do-tariffs-mean.html": [f126, "text/html; charset=utf-8"],
-  "/who-are-we.html": [f127, "text/html; charset=utf-8"],
+  "/assets/fonts/OFL.txt": [f3, "text/plain; charset=utf-8"],
+  "/assets/fonts/figtree-italic-latin-ext.woff2": [f4, "font/woff2"],
+  "/assets/fonts/figtree-italic-latin.woff2": [f5, "font/woff2"],
+  "/assets/fonts/figtree-latin-ext.woff2": [f6, "font/woff2"],
+  "/assets/fonts/figtree-latin.woff2": [f7, "font/woff2"],
+  "/assets/img/20-e1729224438306-253x300.jpeg": [f8, "image/jpeg"],
+  "/assets/img/78840350_645042972910241_6424306485290860544_n-300x225.jpg": [f9, "image/jpeg"],
+  "/assets/img/C4CE-Logo.png": [f10, "image/png"],
+  "/assets/img/CORE-How-it-works-1024x620.png": [f11, "image/png"],
+  "/assets/img/CPA-logo.png": [f12, "image/png"],
+  "/assets/img/Charge-Up-QCOSS-proj-heading.png": [f13, "image/png"],
+  "/assets/img/CommunityResilience_LR.jpg": [f14, "image/jpeg"],
+  "/assets/img/Deaths-from-Natural-Hazzards-300x272.png": [f15, "image/png"],
+  "/assets/img/ERlogolandscape.png": [f16, "image/png"],
+  "/assets/img/Energy-Hierarchy.jpg": [f17, "image/jpeg"],
+  "/assets/img/Healthy_Homes_for_Renters_Logo_smaller-300x119.png": [f18, "image/png"],
+  "/assets/img/How-TO-Guide-2017-212x300.png": [f19, "image/png"],
+  "/assets/img/IMG_1546-300x225.jpg": [f20, "image/jpeg"],
+  "/assets/img/IMG_3303-300x169.jpg": [f21, "image/jpeg"],
+  "/assets/img/MRFQ-generic-graphics-01-1-300x130.png": [f22, "image/png"],
+  "/assets/img/NCES-1-210x300.jpg": [f23, "image/jpeg"],
+  "/assets/img/Rob-Farago-200x300.jpg": [f24, "image/jpeg"],
+  "/assets/img/SFR2-1-e1744002281836.png": [f25, "image/png"],
+  "/assets/img/andrii-leonov-MnEgQdlA0Uo-unsplash-225x300.jpg": [f26, "image/jpeg"],
+  "/assets/img/antbio3-235x300.jpg": [f27, "image/jpeg"],
+  "/assets/img/audrey_headshot-260x300.jpg": [f28, "image/jpeg"],
+  "/assets/img/big-IMG_1546.jpg": [f29, "image/jpeg"],
+  "/assets/img/big-IMG_3303.jpg": [f30, "image/jpeg"],
+  "/assets/img/big-andrii-leonov-MnEgQdlA0Uo-unsplash.jpg": [f31, "image/jpeg"],
+  "/assets/img/big-energy-efficient-g2e897677b_1280.jpg": [f32, "image/jpeg"],
+  "/assets/img/big-patrick-perkins-3wylDrjxH-E-unsplash.jpg": [f33, "image/jpeg"],
+  "/assets/img/big-vivint-solar-9CalgkSRZb8-unsplash.jpg": [f34, "image/jpeg"],
+  "/assets/img/clare.png": [f35, "image/png"],
+  "/assets/img/eh/appliances.jpg": [f36, "image/jpeg"],
+  "/assets/img/eh/best-for-flat-tariff.png": [f37, "image/png"],
+  "/assets/img/eh/best-for-time-of-use-tariff.png": [f38, "image/png"],
+  "/assets/img/eh/better-deal.jpg": [f39, "image/jpeg"],
+  "/assets/img/eh/bill-confused.jpg": [f40, "image/jpeg"],
+  "/assets/img/eh/concession-cards.png": [f41, "image/png"],
+  "/assets/img/eh/concessions-thinking.jpg": [f42, "image/jpeg"],
+  "/assets/img/eh/energy-rating-climate-zones.png": [f43, "image/png"],
+  "/assets/img/eh/energy-rating-labels.png": [f44, "image/png"],
+  "/assets/img/eh/family-cheering.jpg": [f45, "image/jpeg"],
+  "/assets/img/eh/fridge-new.jpg": [f46, "image/jpeg"],
+  "/assets/img/eh/keep-cool.jpg": [f47, "image/jpeg"],
+  "/assets/img/eh/load-shifting.png": [f48, "image/png"],
+  "/assets/img/eh/magnifying-glass.jpg": [f49, "image/jpeg"],
+  "/assets/img/eh/meter-digital.png": [f50, "image/png"],
+  "/assets/img/eh/meter-smart.png": [f51, "image/png"],
+  "/assets/img/eh/meter-types.png": [f52, "image/png"],
+  "/assets/img/eh/meter-wheel-reading.png": [f53, "image/png"],
+  "/assets/img/eh/mould-prevention-tips.png": [f54, "image/png"],
+  "/assets/img/eh/mould-science.png": [f55, "image/png"],
+  "/assets/img/eh/no-interest-loans.png": [f56, "image/png"],
+  "/assets/img/eh/on-off.png": [f57, "image/png"],
+  "/assets/img/eh/reach-for-the-stars.jpg": [f58, "image/jpeg"],
+  "/assets/img/eh/save-money.jpg": [f59, "image/jpeg"],
+  "/assets/img/eh/tariff-controlled-load-1.png": [f60, "image/png"],
+  "/assets/img/eh/tariff-controlled-load-2.png": [f61, "image/png"],
+  "/assets/img/eh/tariff-demand.png": [f62, "image/png"],
+  "/assets/img/eh/tariff-flat.png": [f63, "image/png"],
+  "/assets/img/eh/tariff-time-of-use.png": [f64, "image/png"],
+  "/assets/img/eh/water-rating-label.png": [f65, "image/png"],
+  "/assets/img/energy-efficient-g2e897677b_1280-300x200.jpg": [f66, "image/jpeg"],
+  "/assets/img/favicon.png": [f67, "image/png"],
+  "/assets/img/headshot_ud-225x300.jpg": [f68, "image/jpeg"],
+  "/assets/img/image-300x160.jpg": [f69, "image/jpeg"],
+  "/assets/img/img_7550-300x200.jpg": [f70, "image/jpeg"],
+  "/assets/img/img_7550.jpg": [f71, "image/jpeg"],
+  "/assets/img/logo-full.png": [f72, "image/png"],
+  "/assets/img/logo-mark.png": [f73, "image/png"],
+  "/assets/img/patrick-perkins-3wylDrjxH-E-unsplash-300x223.jpg": [f74, "image/jpeg"],
+  "/assets/img/unnamed-300x300.jpg": [f75, "image/jpeg"],
+  "/assets/img/vivint-solar-9CalgkSRZb8-unsplash-200x300.jpg": [f76, "image/jpeg"],
+  "/assets/img/wind-farm-Raglan-NZ2-300x115.png": [f77, "image/png"],
+  "/assets/js/main.js": [f78, "text/javascript; charset=utf-8"],
+  "/association-rules.html": [f79, "text/html; charset=utf-8"],
+  "/community-energy.html": [f80, "text/html; charset=utf-8"],
+  "/consumer-research.html": [f81, "text/html; charset=utf-8"],
+  "/contact-us.html": [f82, "text/html; charset=utf-8"],
+  "/empowering-households.html": [f83, "text/html; charset=utf-8"],
+  "/energy-concessions.html": [f84, "text/html; charset=utf-8"],
+  "/energy-literacy.html": [f85, "text/html; charset=utf-8"],
+  "/feedback-on-the-10-year-energy-jobs-plan.html": [f86, "text/html; charset=utf-8"],
+  "/files/eh/appliances-reach-for-the-stars.pdf": [f87, "application/pdf"],
+  "/files/eh/bill-explainer-ergon.pdf": [f88, "application/pdf"],
+  "/files/eh/bill-explainer-south-east-queensland.pdf": [f89, "application/pdf"],
+  "/files/eh/energy-concessions.pdf": [f90, "application/pdf"],
+  "/files/eh/home-energy-tune-up-checklist.pdf": [f91, "application/pdf"],
+  "/files/eh/home-energy-tune-up-notes.pdf": [f92, "application/pdf"],
+  "/files/eh/how-to-choose-a-tariff.pdf": [f93, "application/pdf"],
+  "/files/eh/how-to-get-a-better-energy-deal.pdf": [f94, "application/pdf"],
+  "/files/eh/how-to-keep-cool.pdf": [f95, "application/pdf"],
+  "/files/eh/module-1-energy-transition-notes.pdf": [f96, "application/pdf"],
+  "/files/eh/module-2-energy-and-wellbeing-notes.pdf": [f97, "application/pdf"],
+  "/files/eh/module-3-are-you-paying-too-much-notes.pdf": [f98, "application/pdf"],
+  "/files/eh/module-4-what-can-i-do-at-home-notes.pdf": [f99, "application/pdf"],
+  "/files/eh/module-5-future-of-electricity-notes.pdf": [f100, "application/pdf"],
+  "/files/eh/module-6-information-good-bad-ugly-notes.pdf": [f101, "application/pdf"],
+  "/files/eh/mould-science-and-hunting-tips.pdf": [f102, "application/pdf"],
+  "/files/eh/reading-your-electricity-meter.pdf": [f103, "application/pdf"],
+  "/files/eh/save-energy-save-money-tips.pdf": [f104, "application/pdf"],
+  "/foodconnect-shed.html": [f105, "text/html; charset=utf-8"],
+  "/get-updates.html": [f106, "text/html; charset=utf-8"],
+  "/getting-a-better-energy-deal.html": [f107, "text/html; charset=utf-8"],
+  "/home-energy-tools.html": [f108, "text/html; charset=utf-8"],
+  "/household-energy-downloads.html": [f109, "text/html; charset=utf-8"],
+  "/how-to-choose-a-tariff.html": [f110, "text/html; charset=utf-8"],
+  "/how-to-keep-cool.html": [f111, "text/html; charset=utf-8"],
+  "/how-to-videos.html": [f112, "text/html; charset=utf-8"],
+  "/index.html": [f113, "text/html; charset=utf-8"],
+  "/its-time-for-rental-reforms.html": [f114, "text/html; charset=utf-8"],
+  "/key-organisations-and-documents.html": [f115, "text/html; charset=utf-8"],
+  "/livable-homes-for-all.html": [f116, "text/html; charset=utf-8"],
+  "/make-renting-fair-in-queensland.html": [f117, "text/html; charset=utf-8"],
+  "/mandatory-energy-standards-for-rentals.html": [f118, "text/html; charset=utf-8"],
+  "/membership.html": [f119, "text/html; charset=utf-8"],
+  "/mould-and-your-home.html": [f120, "text/html; charset=utf-8"],
+  "/no-interest-loans.html": [f121, "text/html; charset=utf-8"],
+  "/privacy-policy.html": [f122, "text/html; charset=utf-8"],
+  "/reading-your-meter.html": [f123, "text/html; charset=utf-8"],
+  "/save-energy-save-money.html": [f124, "text/html; charset=utf-8"],
+  "/sign-acoss-declaration.html": [f125, "text/html; charset=utf-8"],
+  "/solar-for-rentals-principles.html": [f126, "text/html; charset=utf-8"],
+  "/solar-for-rentals.html": [f127, "text/html; charset=utf-8"],
+  "/take-action.html": [f128, "text/html; charset=utf-8"],
+  "/training-modules.html": [f129, "text/html; charset=utf-8"],
+  "/understanding-your-electricity-bill.html": [f130, "text/html; charset=utf-8"],
+  "/what-do-tariffs-mean.html": [f131, "text/html; charset=utf-8"],
+  "/who-are-we.html": [f132, "text/html; charset=utf-8"],
 };
 
 function respond(entry, status = 200, path = "") {

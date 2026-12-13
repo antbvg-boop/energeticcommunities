@@ -84,6 +84,6 @@ GitHub Pages or Netlify with `public` as the output directory.
 
 ## Notes
 
-- The font is Figtree (Google Fonts), a free stand-in for the commercial typeface used on energyalliance.org.
+- The font is Figtree, a free stand-in for the commercial typeface used on energyalliance.org. It is self-hosted in `public/assets/fonts/` (SIL Open Font License, see `OFL.txt` there), so pages make no requests to Google Fonts.
 - PDFs and documents linked from pages still point to the original site's `wp-content/uploads`.
 - The original "Sign Up to Updates" page had no working form; it now offers an email sign-up link.
