@@ -78,6 +78,10 @@ GitHub Pages or Netlify with `public` as the output directory.
   policy, the accessibility toolbar page, and unfinished template pages (Programs,
   Little/Big Kids).
 
+- [ ] When Energetic Property Intelligence moves to its own domain, change `EPI_URL` in
+  `scripts/build.py`, then rebuild and redeploy. It is linked from the Home Energy
+  Tools page and four guides.
+
 ## Notes
 
 - The font is Figtree (Google Fonts), a free stand-in for the commercial typeface used on energyalliance.org.

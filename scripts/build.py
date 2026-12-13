@@ -17,6 +17,11 @@ TEMPLATES = os.path.join(ROOT, "templates")
 OUT = os.path.join(ROOT, "public")
 
 SITE_NAME = "Energetic Communities Association"
+
+# Energetic Property Intelligence: a separate service linked from the Home Energy
+# Tools page and some guides. Content files write {{EPI}}; change this when it
+# moves to its own domain.
+EPI_URL = "https://energetic-property-intelligence.antbvg.workers.dev"
 TAGLINE = "Equity in Climate Action"
 
 # (label, slug, children). Children may have their own children.
@@ -44,6 +49,7 @@ NAV = [
             ("Appliance Star Ratings", "appliance-star-ratings", []),
             ("Mould and Your Home", "mould-and-your-home", []),
         ]),
+        ("Home Energy Tools", "home-energy-tools", []),
         ("Training Modules", "training-modules", []),
         ("How-to Videos", "how-to-videos", []),
         ("Downloads", "household-energy-downloads", []),
@@ -94,6 +100,7 @@ TITLE_OVERRIDES = {
     "training-modules": "Energy Literacy Training Modules",
     "how-to-videos": "How-to Videos",
     "household-energy-downloads": "Downloads",
+    "home-energy-tools": "Home Energy Tools",
 }
 
 # Short descriptions for <meta name="description">
@@ -118,6 +125,7 @@ DESCRIPTIONS = {
     "training-modules": "Free energy literacy training modules with slides and notes for community workers and trainers.",
     "how-to-videos": "Short videos on reading your meter, draught-proofing and simple home energy efficiency jobs.",
     "household-energy-downloads": "Free guides, flyers and training notes on energy bills, tariffs, concessions and saving energy.",
+    "home-energy-tools": "Free online tools to check a home, decode your power bill and work out which upgrades are worth it, from Energetic Property Intelligence.",
     "take-action": "Ways you can support fairer, affordable and sustainable energy in Queensland.",
 }
 
@@ -248,7 +256,7 @@ def main():
         title = TITLE_OVERRIDES.get(slug, titles.get(slug, {}).get("title", slug))
         aside = render_aside(slug)
         body = fill(page_tpl, title=esc(title), crumbs=render_crumbs(slug, title),
-                    content=read(os.path.join(CONTENT, fn)) + EXTRA.get(slug, ""),
+                    content=(read(os.path.join(CONTENT, fn)) + EXTRA.get(slug, "")).replace("{{EPI}}", EPI_URL),
                     aside=aside, layout_class="" if aside else " no-aside")
         write(slug, title, body)
 
