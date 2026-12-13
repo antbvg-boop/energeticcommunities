@@ -18,6 +18,7 @@ templates/         base.html (header/footer), page.html (inner pages), home.html
 scripts/
   import_content.py  Pulls page bodies out of saved WordPress pages and cleans them
   build.py           Renders templates + content into public/ (stdlib only)
+  gen_worker.py      Generates worker/index.js, which serves public/ on Cloudflare Workers
 ```
 
 ## Editing
@@ -40,9 +41,20 @@ Then open http://localhost:8000.
 
 ## Deploy
 
-`public/` is a plain static folder, so it can go to any static host
-(Cloudflare Pages, GitHub Pages, Netlify). Use `public` as the output directory;
-no build command is needed unless you want the host to run `python3 scripts/build.py`.
+The site is live on Cloudflare Workers at https://energeticcommunities.antbvg.workers.dev.
+The Worker bundles every file in `public/` into the script (`worker/index.js`,
+generated), so no separate asset upload is needed. To redeploy after changes:
+
+```bash
+python3 scripts/build.py && python3 scripts/gen_worker.py
+```
+
+```bash
+npx wrangler@4 deploy
+```
+
+`public/` is still a plain static folder, so it can also go to Cloudflare Pages,
+GitHub Pages or Netlify with `public` as the output directory.
 
 ## Notes
 

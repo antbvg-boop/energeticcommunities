@@ -353,3 +353,5 @@ a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
   .site-header { backdrop-filter: none; background: var(--cream); }
   .main-nav { inset: auto 0 auto 0; top: 84px; height: calc(100dvh - 84px); }
 }
+.site-header .container { width: min(1400px, 100% - 48px); }
+@media (max-width: 1400px) { .main-nav a { padding: 10px 11px; } }

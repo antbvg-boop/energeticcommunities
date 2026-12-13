@@ -9,6 +9,7 @@ templates/*.html, and writes public/<slug>.html. Standard library only.
 import html
 import json
 import os
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, "content")
@@ -180,11 +181,18 @@ def main():
         doc_title = SITE_NAME + " – " + TAGLINE if slug == "index" else f"{title} – {SITE_NAME}"
         out = fill(base, title=esc(doc_title), description=esc(DESCRIPTIONS.get(slug, DESCRIPTIONS["index"])),
                    nav=render_nav(slug), body=body)
+        if slug == "404":  # served at any depth, so use root-relative URLs
+            out = re.sub(r'(href|src)="(?![a-z]+:|/|#)', r'\1="/', out)
         with open(os.path.join(OUT, href(slug)), "w", encoding="utf-8") as f:
             f.write(out)
         print("wrote", href(slug))
 
     write("index", "Home", home)
+    write("404", "Page not found", fill(
+        page_tpl, title="Page not found", crumbs='<a href="/">Home</a><span>/</span>404',
+        content='<p>Sorry, we couldn’t find that page. It may have moved when the site was rebuilt.</p>'
+                '<p><a class="btn btn-green" href="/">Go to the home page <span class="arrow">→</span></a></p>',
+        aside="", layout_class=" no-aside"))
     for fn in sorted(os.listdir(CONTENT)):
         if not fn.endswith(".html") or fn == "index.html":
             continue
