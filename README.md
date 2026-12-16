@@ -79,6 +79,29 @@ python3 scripts/build.py --variant b && python3 scripts/gen_worker.py --variant 
 npx wrangler deploy --config wrangler-b.jsonc
 ```
 
+## Version C (strategy day version, for user testing)
+
+Version C puts the December 2026 strategy day into practice. It leads with the vision
+("Our homes will protect us from the world that is coming"), states the mission, and
+organises the site around the three groups the mission names: households, communities and
+policymakers. It adds a Research & ideas page (home of the future Literacy corner and
+nerding-session notes) and a Vision, mission and values page. It is served at
+https://energeticcommunities-c.antbvg.workers.dev and asks search engines not to index it.
+
+C starts from version B (`INHERITS = "b"` in `variants/c/variant.py`), so B's menu, task
+links and accessibility fixes carry over. Only C's own changes are stored in `variants/c/`.
+
+```bash
+python3 scripts/build.py --variant c && python3 scripts/gen_worker.py --variant c
+```
+
+```bash
+npx wrangler deploy --config wrangler-c.jsonc
+```
+
+Still to confirm with the team: the "in practice" line under each value. The Equity value
+is left off the public site for now.
+
 ## To do
 
 - [ ] Set up online donations (for example Stripe, PayPal or GiveNow). For now the Take Action
