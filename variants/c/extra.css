@@ -1,0 +1,38 @@
+/* ===== Version C additions (after version B's) ===== */
+/* ---- Homepage: three doors ---- */
+.doors { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px; margin-top: 40px; }
+.door { display: flex; flex-direction: column; padding: 30px 28px; border-radius: var(--radius); background: var(--cream-2); border: 1px solid var(--line); }
+.door h3 { margin: 0 0 8px; font-size: 26px; }
+.door h3 a { color: var(--green-dark); text-decoration: none; }
+.door h3 a:hover { text-decoration: underline; }
+.door > p { margin: 0 0 14px; color: var(--muted); font-size: 16px; }
+.door-links { list-style: none; margin: 0 0 22px; padding: 0; flex: 1; }
+.door-links li { border-top: 1px solid var(--line); }
+.door-links a { display: block; padding: 10px 0; font-weight: 600; color: var(--green-dark); text-decoration: none; }
+.door-links a::after { content: " →"; color: var(--green); }
+.door-links a:hover, .door-links a:focus-visible { text-decoration: underline; }
+.door .btn { align-self: flex-start; }
+
+/* ---- Values ---- */
+.values { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; margin-top: 36px; }
+.value { background: #fff; border-radius: var(--radius); padding: 26px 24px; border-top: 5px solid var(--yellow); }
+.value h3 { margin: 0 0 8px; color: var(--green-dark); font-size: 22px; }
+.value p { margin: 0; color: var(--muted); font-size: 16px; }
+.more-link { font-weight: 700; color: var(--green); }
+
+/* ---- Vision, mission and values page ---- */
+.purpose { display: grid; gap: 18px; margin: 8px 0 36px; }
+.purpose-item { background: var(--cream-2); border: 1px solid var(--line); border-radius: 22px; padding: 26px 28px; }
+.purpose-item p { margin: 0 0 8px; }
+.purpose-item .eyebrow { color: var(--green); }
+.purpose-line { font-size: clamp(22px, 2.4vw, 30px); line-height: 1.25; font-weight: 800; color: var(--green-dark); }
+.purpose-vision { background: var(--green-dark); border-color: var(--green-dark); }
+.purpose-vision .eyebrow { color: var(--yellow); }
+.purpose-vision .purpose-line { color: var(--cream); }
+.value-list dt { font-size: 22px; font-weight: 800; color: var(--green-dark); margin-top: 26px; }
+.value-list dd { margin: 6px 0 0; padding-left: 18px; border-left: 4px solid var(--yellow); }
+.value-list dd p { margin: 0 0 8px; }
+.in-practice { color: var(--muted); font-size: 16px; }
+
+/* ---- Footer ---- */
+.footer-vision { font-weight: 800; font-size: 18px; color: var(--yellow); margin-bottom: 8px !important; }

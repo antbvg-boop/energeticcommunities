@@ -3,6 +3,7 @@
 
 Usage: python3 scripts/build.py              # version A, the live site, into public/
        python3 scripts/build.py --variant b  # version B (comparison), into dist-b/
+       python3 scripts/build.py --variant c  # version C (strategy day), into dist-c/
 
 Reads content/<slug>.html fragments (see scripts/import_content.py) and
 templates/*.html, and writes public/<slug>.html. Standard library only.
@@ -10,7 +11,8 @@ templates/*.html, and writes public/<slug>.html. Standard library only.
 A variant lives in variants/<name>/: variant.py (navigation and content
 changes), templates/ and content/ (files that replace the shared ones),
 extra.css (appended to the shared stylesheet) and main.js. Everything else is
-shared with version A.
+shared with version A. A variant can set INHERITS = "<other variant>" to start
+from that variant's templates, content, extra.css and main.js.
 """
 import html
 import importlib.util
@@ -248,12 +250,13 @@ def fill(tpl, **kw):
 
 VARIANT = None   # the loaded variants/<name>/variant.py module, if any
 VDIR = None
+VDIRS = []       # the variant's folder, then the folder of any variant it inherits from
 
 
 def src(kind, name):
     """Path of a template or content file, preferring the variant's copy."""
-    if VDIR:
-        p = os.path.join(VDIR, kind, name)
+    for d in VDIRS:
+        p = os.path.join(d, kind, name)
         if os.path.exists(p):
             return p
     return os.path.join(TEMPLATES if kind == "templates" else CONTENT, name)
@@ -265,6 +268,10 @@ def load_variant(name):
     spec = importlib.util.spec_from_file_location("variant_" + name, os.path.join(VDIR, "variant.py"))
     VARIANT = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(VARIANT)
+    VDIRS[:] = [VDIR]
+    parent = getattr(VARIANT, "INHERITS", None)
+    if parent:
+        VDIRS.append(os.path.join(ROOT, "variants", parent))
     OUT = os.path.join(ROOT, f"dist-{name}")
     NAV = VARIANT.NAV
     SUB_TOGGLES = True
@@ -278,10 +285,13 @@ def load_variant(name):
     css = read(os.path.join(OUT, "assets", "css", "site.css"))
     for old, new in getattr(VARIANT, "CSS_REPLACE", []):
         css = css.replace(old, new)
-    css += "\n" + read(os.path.join(VDIR, "extra.css"))
+    for d in reversed(VDIRS):
+        if os.path.exists(os.path.join(d, "extra.css")):
+            css += "\n" + read(os.path.join(d, "extra.css"))
     with open(os.path.join(OUT, "assets", "css", "site.css"), "w", encoding="utf-8") as f:
         f.write(css)
-    shutil.copy(os.path.join(VDIR, "main.js"), os.path.join(OUT, "assets", "js", "main.js"))
+    js = next(os.path.join(d, "main.js") for d in VDIRS if os.path.exists(os.path.join(d, "main.js")))
+    shutil.copy(js, os.path.join(OUT, "assets", "js", "main.js"))
 
 
 def transform(slug, text):
@@ -321,8 +331,9 @@ def main():
                 '<p><a class="btn btn-green" href="/">Go to the home page <span class="arrow">→</span></a></p>',
         aside="", layout_class=" no-aside"))
     names = set(os.listdir(CONTENT))
-    if VDIR and os.path.isdir(os.path.join(VDIR, "content")):
-        names |= set(os.listdir(os.path.join(VDIR, "content")))
+    for d in VDIRS:
+        if os.path.isdir(os.path.join(d, "content")):
+            names |= set(os.listdir(os.path.join(d, "content")))
     for fn in sorted(names):
         if not fn.endswith(".html") or fn == "index.html":
             continue
