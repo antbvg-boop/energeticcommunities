@@ -99,9 +99,8 @@ python3 scripts/build.py --variant c && python3 scripts/gen_worker.py --variant 
 npx wrangler deploy --config wrangler-c.jsonc
 ```
 
-Still to confirm with the team: the public wording of the values (especially Equity) and
-their "in practice" lines, whether the vision is final, and the home energy assessments
-pilot note on the For Households page.
+Still to confirm with the team: the "in practice" line under each value. The Equity value
+is left off the public site for now.
 
 ## To do
 
