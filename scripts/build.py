@@ -29,10 +29,9 @@ OUT = os.path.join(ROOT, "public")
 
 SITE_NAME = "Energetic Communities Association"
 
-# Energetic Property Intelligence: a separate service linked from the Home Energy
-# Tools page and some guides. Content files write {{EPI}}; change this when it
-# moves to its own domain.
-EPI_URL = "https://energetic-property-intelligence.antbvg.workers.dev"
+# Energetic Homes (formerly Energetic Property Intelligence): a separate service
+# linked from the Home Energy Tools page and some guides. Content files write {{EPI}}.
+EPI_URL = "https://www.energetic.homes"
 TAGLINE = "Equity in Climate Action"
 
 # (label, slug, children). Children may have their own children.
@@ -136,7 +135,7 @@ DESCRIPTIONS = {
     "training-modules": "Free energy literacy training modules with slides and notes for community workers and trainers.",
     "how-to-videos": "Short videos on reading your meter, draught-proofing and simple home energy efficiency jobs.",
     "household-energy-downloads": "Free guides, flyers and training notes on energy bills, tariffs, concessions and saving energy.",
-    "home-energy-tools": "Free online tools to check a home, decode your power bill and work out which upgrades are worth it, from Energetic Property Intelligence.",
+    "home-energy-tools": "Free online tools to check a home, decode your power bill and work out which upgrades are worth it, from Energetic Homes.",
     "take-action": "Ways you can support fairer, affordable and sustainable energy in Queensland.",
 }
 

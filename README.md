@@ -123,9 +123,6 @@ is left off the public site for now.
   policy, the accessibility toolbar page, and unfinished template pages (Programs,
   Little/Big Kids).
 
-- [ ] When Energetic Property Intelligence moves to its own domain, change `EPI_URL` in
-  `scripts/build.py`, then rebuild and redeploy. It is linked from the Home Energy
-  Tools page and four guides.
 
 ## Notes
 

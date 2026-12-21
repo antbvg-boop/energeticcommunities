@@ -461,7 +461,7 @@ a:hover { color: var(--green-dark); text-decoration-thickness: 2px; }
 /* Seven top-level menu items: drop the brand text and tighten the links on narrower desktops */
 @media (min-width: 1301px) { .brand-text, .header-cta .btn-outline-dark { display: none; } }
 @media (min-width: 1301px) and (max-width: 1480px) { .main-nav a { padding: 10px 9px; font-size: 14.5px; } .header-cta .btn { padding-inline: 18px; } }
-/* Home Energy Tools (links to Energetic Property Intelligence, a separate service) */
+/* Home Energy Tools (links to Energetic Homes, a separate service) */
 .prose .tool-cards { grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin: 16px 0 36px; }
 .prose .tool-cards .card-body { padding: 22px 24px 24px; }
 .prose .callout p:last-child { margin-bottom: 0; }

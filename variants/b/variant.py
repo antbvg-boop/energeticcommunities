@@ -75,7 +75,7 @@ CSS_REPLACE = [
     ("1301px", "1024px"),
 ]
 
-EPI_CUE = '<span class="ext-cue">Opens Energetic Property Intelligence</span>'
+EPI_CUE = '<span class="ext-cue">Opens Energetic Homes</span>'
 
 PREPEND = {
     "community-energy": """<div class="proof-box">
@@ -109,7 +109,7 @@ def _label_module(m):
 
 TRANSFORMS = [
     # A consistent cue on every link that leaves for the separate tools service
-    ("*", r'<span class="tool-note">Energetic Property Intelligence, an independent service\. <a href="home-energy-tools\.html">About our tools</a>\.</span>',
+    ("*", r'<span class="tool-note">Energetic Homes, an independent service\. <a href="home-energy-tools\.html">About our tools</a>\.</span>',
      EPI_CUE + ' <a class="tool-about" href="home-energy-tools.html">About our tools</a>'),
     # Training: name each button so screen readers can tell them apart
     ("training-modules", r'<h3>Module (\w+):[^<]*</h3>\s*<p>[\s\S]*?</p>\s*<p class="btn-row">[\s\S]*?</p>', _label_module),

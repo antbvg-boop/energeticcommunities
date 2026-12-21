@@ -80,6 +80,6 @@ Read each task aloud and start from the homepage each time. Stop a task after 3 
 
 **Watch for:**
 - hesitation at the menu,
-- surprise when a link leaves for the separate tools site (Energetic Property Intelligence),
+- surprise when a link leaves for the separate tools site (Energetic Homes),
 - scrolling past the first actions,
 - confusion between "Energy Literacy" and "EmPowering Households".
